@@ -1,0 +1,6 @@
+# Niemals ins Repo: Schlüssel und lokale Dateien
+config.js
+.env
+.env.*
+node_modules/
+.netlify/
